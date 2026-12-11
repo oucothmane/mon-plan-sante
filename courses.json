@@ -1,0 +1,202 @@
+{
+  "description": "Liste de courses pour un cycle de 8 jours (4 Jours ON + 4 Jours OFF).",
+  "shopRules": {
+    "eggWeightG": 56.7,
+    "eggBoxSize": 12,
+    "oilDensity": 0.916,
+    "meats": [
+      {
+        "id": "chicken",
+        "label": "Filets de poulet surgelés",
+        "packSize": 1000,
+        "one": "sachet 1 kg",
+        "many": "sachets 1 kg"
+      },
+      {
+        "id": "turkey",
+        "label": "Escalopes de dinde",
+        "mult": 1
+      },
+      {
+        "id": "cod",
+        "label": "Cabillaud",
+        "mult": 1
+      },
+      {
+        "id": "beef5",
+        "label": "Bœuf haché 5 %",
+        "mult": 1
+      }
+    ],
+    "fresh": [
+      {
+        "id": "veggies",
+        "label": "Légumes doux (haricots verts, courgettes)",
+        "mult": 1
+      },
+      {
+        "id": "sweet_potato",
+        "label": "Patate douce",
+        "mult": 1
+      },
+      {
+        "id": "banana",
+        "label": "Bananes",
+        "mult": 1.45
+      },
+      {
+        "id": "berries",
+        "label": "Fruits rouges surgelés",
+        "packSize": 500,
+        "one": "sachet 500 g",
+        "many": "sachets 500 g"
+      },
+      {
+        "id": "citrons",
+        "label": "Citrons frais",
+        "fixed": true,
+        "need": "Vinaigrette méditerranéenne (salades/légumes) & poulet midi",
+        "buy": "4–5 citrons"
+      }
+    ],
+    "epicerie": [
+      {
+        "id": "rice",
+        "label": "Riz basmati",
+        "packSize": 1000,
+        "one": "paquet 1 kg",
+        "many": "paquets 1 kg",
+        "optional": true
+      },
+      {
+        "id": "olive_oil",
+        "label": "Huile d'olive",
+        "type": "oil"
+      },
+      {
+        "id": "walnuts",
+        "label": "Noix de Grenoble",
+        "packSize": 150,
+        "one": "sachet 150 g",
+        "many": "sachets 150 g",
+        "optional": true
+      },
+      {
+        "id": "peanut_butter",
+        "label": "Beurre de cacahuète 100 % (sans sucre)",
+        "packSize": 350,
+        "one": "pot 350 g",
+        "many": "pots 350 g",
+        "optional": true
+      },
+      {
+        "id": "ketchup",
+        "label": "Ketchup sans sucres ajoutés",
+        "packSize": 400,
+        "one": "flacon 400 g",
+        "many": "flacons 400 g",
+        "optional": true
+      }
+    ],
+    "assaisonnements": [
+      {
+        "id": "vinaigre",
+        "label": "Vinaigre de cidre ou balsamique (sans sucre)",
+        "need": "Vinaigrette méditerranéenne (alternative citron)",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "paprika_fume",
+        "label": "Paprika fumé",
+        "need": "Poulet midi & soir",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "curcuma",
+        "label": "Curcuma moulu",
+        "need": "Riz, poulet & patate douce",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "gingembre",
+        "label": "Gingembre moulu",
+        "need": "Poulet midi (anti-ballonnement)",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "cumin",
+        "label": "Cumin doux",
+        "need": "Patate douce, légumes & vinaigrette",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "herbes",
+        "label": "Thym, origan & herbes de Provence",
+        "need": "Vinaigrette méditerranéenne, poulet & légumes",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "laurier",
+        "label": "Feuilles de laurier",
+        "need": "Cuisson riz casserole",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "cannelle",
+        "label": "Cannelle moulue",
+        "need": "Shaker (digestion & goût)",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "sel_poivre",
+        "label": "Sel & poivre noir",
+        "need": "Assaisonnement quotidien",
+        "buy": "Vérifier stock"
+      }
+    ],
+    "complements": [
+      {
+        "id": "whey",
+        "label": "Whey isolate (Nutri&Co)",
+        "fromFood": true,
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "creatine",
+        "label": "Créatine monohydrate (Nutri&Co)",
+        "fromFood": true,
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "omega3",
+        "label": "Oméga-3 (Nutri&Co)",
+        "need": "Midi (avec repas)",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "vitd3",
+        "label": "Vitamine D3",
+        "need": "Midi (avec repas)",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "zinc",
+        "label": "Zinc (1 gélule)",
+        "need": "Shaker / entraînement (espacé café/thé)",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "collagen",
+        "label": "Collagène (optionnel)",
+        "need": "Shaker",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "magnesium",
+        "label": "Magnésium bisglycinate (Nutri&Co)",
+        "need": "Soir (dîner ou coucher)",
+        "buy": "Vérifier stock"
+      }
+    ]
+  }
+}

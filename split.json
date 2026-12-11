@@ -1,0 +1,288 @@
+{
+  "description": "Programme Musculation — PPL 3 séances sur cycle de 6 jours (Push · Off · Pull · Off · Legs · Off) : 6 exos · 16 séries/séance (+ dropset Élévations latérales / Face Pull / Mollets si en forme, alternance avant-bras en Legs), RIR 2 strict RDL / RIR 1–2 poly (3 séries) / RIR 0–1 iso (3 séries) / RIR 0 sur les exos à 2 séries + routine Posture et gainage ~12 min les jours OFF.",
+  "deloadMaxSets": 2,
+  "defaultStepKg": 2.5,
+  "tech": {
+    "dropset": {
+      "n": "dropset (+1)",
+      "N": "+1 Dropset",
+      "k": "D",
+      "steps": 1,
+      "tip": "Dropset (sur la dernière série, uniquement les jours où l’énergie est au vert) : baisse la charge de ~25–30 % sans pause et pousse jusqu’à RIR 0–1 (exécution stricte)."
+    }
+  },
+  "altExercises": {
+    "forearms": [
+      {
+        "m": "Avant-bras",
+        "n": "Wrist Curls (haltères)",
+        "short": "Wrist Curls",
+        "note": "Avant-bras (fléchisseurs) · aux haltères pour le valgus (alternance d’un cycle à l’autre)",
+        "sets": 3,
+        "reps": "15–20",
+        "rir": "RIR 0–1",
+        "rest": 60
+      },
+      {
+        "m": "Avant-bras",
+        "n": "Reverse Wrist Curls (haltères)",
+        "short": "Reverse Wrist Curls",
+        "note": "Avant-bras (extenseurs) · aux haltères pour le valgus (alternance d’un cycle à l’autre)",
+        "sets": 3,
+        "reps": "15–20",
+        "rir": "RIR 0–1",
+        "rest": 60
+      }
+    ]
+  },
+  "cycleKeys": [
+    "PUSH",
+    null,
+    "PULL",
+    null,
+    "LEGS",
+    null
+  ],
+  "sessions": {
+    "PUSH": {
+      "day": "J1",
+      "short": "Push",
+      "label": "Push",
+      "title": "🔴 J1 — Push (Pecs · Épaules · Triceps)",
+      "sub": "Pecs · Épaule lat. · Triceps · 6 exos · 16 séries",
+      "ex": [
+        {
+          "m": "Pecs",
+          "n": "Développé couché",
+          "note": "Pecs poly · omoplates serrées et basses collées au banc, ne pas décrocher en haut",
+          "sets": 3,
+          "reps": "8–10",
+          "rir": "RIR 1–2",
+          "rest": 120,
+          "poly": true,
+          "defaultKg": 60
+        },
+        {
+          "m": "Pecs",
+          "n": "Développé incliné",
+          "note": "Pecs poly · omoplates serrées et abaissées, épaules en arrière",
+          "sets": 3,
+          "reps": "8–12",
+          "rir": "RIR 1–2",
+          "rest": 120,
+          "poly": true,
+          "defaultKg": 40
+        },
+        {
+          "m": "Pecs",
+          "n": "Pec-Deck",
+          "note": "Pecs iso · épaules basses et en arrière, pause 1 s",
+          "sets": 2,
+          "reps": "10–15",
+          "rir": "RIR 0",
+          "rest": 60,
+          "defaultKg": 45
+        },
+        {
+          "m": "Épaule lat.",
+          "n": "Élévations latérales (haltères ou poulie basse)",
+          "note": "Épaules lat. · épaules basses, sans élan · dropset sur la dernière série si en forme",
+          "sets": 3,
+          "reps": "12–15",
+          "rir": "RIR 0–1",
+          "rest": 60,
+          "tech": "dropset"
+        },
+        {
+          "m": "Triceps",
+          "n": "Barre au front haltères",
+          "note": "Triceps · coudes fixes, étirement complet derrière la tête",
+          "sets": 3,
+          "reps": "10–12",
+          "rir": "RIR 0–1",
+          "rest": 60,
+          "defaultKg": 12
+        },
+        {
+          "m": "Triceps",
+          "n": "Extensions triceps corde (poulie haute)",
+          "note": "Triceps · coudes collés au buste, écarte la corde en bas",
+          "sets": 2,
+          "reps": "10–15",
+          "rir": "RIR 0",
+          "rest": 60,
+          "defaultKg": 25
+        }
+      ]
+    },
+    "PULL": {
+      "day": "J3",
+      "short": "Pull",
+      "label": "Pull",
+      "title": "🔵 J3 — Pull (Dos · Épaule post. · Biceps)",
+      "sub": "Dos · Épaule post. · Biceps · 6 exos · 16 séries",
+      "ex": [
+        {
+          "m": "Dos",
+          "n": "Tirage vertical",
+          "note": "Dos largeur · poitrine sortie, abaisser d’abord les omoplates",
+          "sets": 3,
+          "reps": "8–12",
+          "rir": "RIR 1–2",
+          "rest": 120,
+          "poly": true,
+          "defaultKg": 65
+        },
+        {
+          "m": "Dos",
+          "n": "Tirage horizontal prise neutre large",
+          "note": "Dos épaisseur / haut du dos · buste droit, épaules en arrière",
+          "sets": 3,
+          "reps": "8–12",
+          "rir": "RIR 1–2",
+          "rest": 120,
+          "poly": true,
+          "defaultKg": 55
+        },
+        {
+          "m": "Dos",
+          "n": "Tirage horizontal prise neutre serrée unilatérale",
+          "note": "Dos épaisseur · charge à caler par bras, buste droit",
+          "sets": 2,
+          "reps": "8–12",
+          "rir": "RIR 0",
+          "rest": 120,
+          "poly": true
+        },
+        {
+          "m": "Épaule post.",
+          "n": "Face Pull (poulie haute corde)",
+          "note": "Arrière d’épaule + posture · vers le front, coudes hauts, rotation externe, pause 1 s · dropset sur la dernière série si en forme",
+          "sets": 3,
+          "reps": "15–20",
+          "rir": "RIR 0–1",
+          "rest": 60,
+          "tech": "dropset"
+        },
+        {
+          "m": "Biceps",
+          "n": "Curl poulie basse barre EZ",
+          "note": "Biceps · épaules basses et en arrière, zéro élan",
+          "sets": 3,
+          "reps": "10–12",
+          "rir": "RIR 0–1",
+          "rest": 60,
+          "defaultKg": 12
+        },
+        {
+          "m": "Biceps",
+          "n": "Curl marteau",
+          "note": "Biceps + avant-bras · haltères prise neutre, top valgus, épaules basses",
+          "sets": 2,
+          "reps": "10–12",
+          "rir": "RIR 0",
+          "rest": 60,
+          "defaultKg": 14
+        }
+      ]
+    },
+    "LEGS": {
+      "day": "J5",
+      "short": "Legs",
+      "label": "Legs",
+      "title": "🟢 J5 — Legs (Jambes · Mollets · Avant-bras)",
+      "sub": "Ischios · Quads · Mollets · Avant-bras · 6 exos · 16 séries",
+      "ex": [
+        {
+          "m": "Ischios",
+          "n": "Leg Curl",
+          "note": "En 1er pour chauffer genoux/ischios · exécution propre et stricte",
+          "sets": 2,
+          "reps": "10–15",
+          "rir": "RIR 0",
+          "rest": 60,
+          "defaultKg": 55
+        },
+        {
+          "m": "Quads",
+          "n": "Leg Extension",
+          "note": "Quads · pause 1 s en haut",
+          "sets": 2,
+          "reps": "12–15",
+          "rir": "RIR 0",
+          "rest": 60,
+          "defaultKg": 60
+        },
+        {
+          "m": "Ischios",
+          "n": "Soulevé de terre roumain",
+          "note": "Ischios · dos plat, épaules tirées en arrière",
+          "sets": 3,
+          "reps": "8–10",
+          "rir": "RIR 2 strict",
+          "rest": 150,
+          "poly": true,
+          "defaultKg": 60,
+          "stepKg": 5
+        },
+        {
+          "m": "Quads",
+          "n": "Presse à cuisses",
+          "note": "Quads poly · amplitude complète, bas du dos collé au dossier",
+          "sets": 3,
+          "reps": "8–12",
+          "rir": "RIR 1–2",
+          "rest": 150,
+          "poly": true,
+          "defaultKg": 140,
+          "stepKg": 5
+        },
+        {
+          "m": "Mollets",
+          "n": "Mollets (debout ou presse)",
+          "note": "Amplitude complète, pause 2 s en bas, pas de rebond · dropset sur la dernière série si en forme",
+          "sets": 3,
+          "reps": "10–15",
+          "rir": "RIR 0–1",
+          "rest": 60,
+          "defaultKg": 40,
+          "tech": "dropset"
+        },
+        {
+          "altKey": "forearms"
+        }
+      ]
+    }
+  },
+  "recovery": [
+    [
+      {
+        "n": "Étirement pectoraux à la porte",
+        "d": "2 × 45 s/côté · bras à 90°, respiration calme sans forcer sur l’articulation",
+        "tag": "Chaque OFF"
+      },
+      {
+        "n": "Étirement du psoas",
+        "d": "2 × 45 s/côté · genou arrière au sol, bassin rétroversé en serrant la fesse",
+        "tag": "Chaque OFF"
+      },
+      {
+        "n": "Gainage planche",
+        "d": "3 × 45–60 s · fesses serrées, dos neutre, épaules basses",
+        "tag": "Chaque OFF"
+      },
+      {
+        "n": "Bird dog",
+        "d": "3 × 15 s/côté · maintien contrôlé, dos neutre",
+        "tag": "Chaque OFF"
+      }
+    ]
+  ],
+  "rules": {
+    "progression": "Double progression : +2,5 kg (+5 kg sur les polyarticulaires jambes) dès que toutes les séries valident le haut de la fourchette au bon RIR. Intensité : RIR 2 strict (RDL) · RIR 1–2 (poly à 3 séries) · RIR 0–1 (iso à 3 séries) · RIR 0 (exos à 2 séries).",
+    "rest": "2′30 sur le soulevé de terre roumain et la presse à cuisses · 2′ sur les autres polyarticulaires · 1′ sur les isolations.",
+    "restShort": "2′30 RDL/Presse · 2′ poly · 1′ iso · 6 exos · 16 séries",
+    "posture": "PPL cycle 6 jours sans dates fixes (1 ON / 1 OFF : Push · Off · Pull · Off · Legs · Off). Séance ratée : reprendre la séance prévue le lendemain sans rattraper. Omoplates serrées et basses sur développés/Pec-Deck, rétraction scapulaire sur tirages, zéro développé militaire, routine posture/gainage ~12 min chaque jour OFF.",
+    "deload": "Réactif (fatigue nerveuse, sommeil dégradé ou stagnation 2 séances d’affilée) : 1 cycle de 6 jours à 2 séries/exo, RIR 4 (poly) et RIR 3 (iso)."
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "description": "Les 3 prises de la journée (2 repas + 1 shaker : Midi, Shaker, Soir).",
+  "mealMeta": {
+    "midi": {
+      "num": "1",
+      "name": "Midi",
+      "sub": "Repas 1",
+      "supps": "Oméga-3 (Nutri&Co) · Vitamine D3",
+      "suppNote": "Avec le repas du midi",
+      "ensureFoods": [
+        "olive_oil",
+        "ketchup"
+      ]
+    },
+    "collation": {
+      "num": "2",
+      "nameOn": "Shaker post-séance",
+      "nameOff": "Collation shaker",
+      "subOn": "Après entraînement",
+      "subOff": "Dans l’après-midi",
+      "supps": "Zinc (1 gélule) · Collagène (optionnel)",
+      "suppNote": "Autour de l’entraînement / shaker · Zinc espacé du café/thé",
+      "ensureFoods": [
+        "berries",
+        "banana",
+        "peanut_butter",
+        "walnuts"
+      ]
+    },
+    "soir": {
+      "num": "3",
+      "name": "Soir",
+      "sub": "Dîner",
+      "supps": "Magnésium bisglycinate (Nutri&Co)",
+      "suppNote": "Au dîner ou avant de dormir",
+      "ensureFoods": [
+        "olive_oil",
+        "ketchup"
+      ]
+    }
+  },
+  "digestionGuide": {
+    "sectionLabel": "Digestion",
+    "title": "Préparation digeste",
+    "sub": "Cuisson douce, épices anti-ballonnement & repas légers",
+    "sections": [
+      {
+        "title": "Riz basmati & patate douce",
+        "badge": "Féculents",
+        "tips": [
+          "Riz basmati : rince 3 fois à l’eau froide jusqu’à ce que l’eau soit presque claire (enlève l’excès d’amidon), puis cuis à feu doux couvert 12 min (jamais croquant).",
+          "Patate douce : épluche-la et cuis-la à la vapeur-rôtie (Steam Air Fry) jusqu’à ce qu’elle soit bien fondante.",
+          "Mange chaud ou bien réchauffé : les féculents froids forment de l’amidon résistant qui fait gonfler plus facilement."
+        ]
+      },
+      {
+        "title": "Assaisonnements & réflexes",
+        "badge": "Anti-ballonnement",
+        "tips": [
+          "Épices amies du ventre plat : curcuma, gingembre, cumin doux, paprika fumé, thym, origan, laurier, citron (évite ail et oignon en poudre si tu ballonne facilement).",
+          "Vinaigrette méditerranéenne (salade & légumes) : utilise la majorité de ton huile d’olive crue à froid + jus d’½ citron (ou 1 c. à soupe de vinaigre de cidre/balsamique) + origan/thym + sel et poivre (mélange d’abord sel + citron/vinaigre, puis fouette l’huile).",
+          "Mâche bien, évite les boissons glacées pendant le repas et marche 5–10 min après manger si possible."
+        ]
+      }
+    ]
+  },
+  "recipes": {
+    "introTitle": "Cuisine healthy & digeste",
+    "introSub": "Ninja Speedi & Casserole · cuisson douce anti-ballonnement · vinaigrette méditerranéenne",
+    "gear": [
+      "Ninja Speedi",
+      "Casserole",
+      "Blender"
+    ],
+    "items": [
+      {
+        "id": "midi",
+        "num": "1",
+        "title": "Midi · Poulet citron-épices, riz basmati & légumes",
+        "sub": "Riz doux à la casserole + poulet vapeur-doré au Ninja Speedi",
+        "gear": "Ninja Speedi + Casserole",
+        "mode": "Casserole 12 min · Steam Air Fry 190 °C",
+        "time": "15–18 min",
+        "ingredients": [
+          "150 g filets de poulet",
+          "90 g riz basmati cru + 180 ml eau",
+          "100 g légumes doux / salade",
+          "20 g huile d’olive (5 g cuisson + 15 g en vinaigrette méditerranéenne)",
+          "20 g ketchup sans sucres ajoutés",
+          "Vinaigrette méditerranéenne : reste d’huile d’olive crue, jus d’½ citron (ou vinaigre de cidre/balsamique), origan/thym, sel, poivre",
+          "Épices poulet : paprika fumé, curcuma, gingembre, thym/origan, jus de citron, sel, poivre"
+        ],
+        "steps": [
+          "À la casserole (méthode anti-ballonnement) : rince les 90 g de riz basmati 3 fois à l’eau froide jusqu’à eau quasi claire. Cuis à feu doux couvert 12 min avec 180 ml d’eau, 1 pincée de sel et 1 pincée de curcuma (ou 1 feuille de laurier), puis laisse reposer 3 min hors du feu.",
+          "Assaisonnement healthy du poulet : mélange les 150 g de poulet (en cubes ou filets) avec 5 g d’huile d’olive, paprika fumé, curcuma, poivre noir, 1 pincée de gingembre moulu, origan/thym et un filet de jus de citron.",
+          "Au Ninja Speedi : verse 150 ml d’eau au fond de la cuve, pose la grille, répartis le poulet épicé + les 100 g de légumes doux. Curseur sur RAPID COOKER → mode STEAM AIR FRY → 190 °C · 12–14 min (ajoute 3 min si le poulet sort du congélateur).",
+          "Prépare ta vinaigrette méditerranéenne (sel + poivre + origan/thym + jus d’½ citron ou vinaigre de cidre/balsamique, puis fouette les 15 g d’huile d’olive crue) pour la salade/les légumes, et sers le plat chaud avec 20 g de ketchup sans sucres ajoutés."
+        ],
+        "tip": "Le combo vapeur + air fry garde le poulet ultra tendre sans brûler l’huile, et la vinaigrette méditerranéenne (huile d’olive crue + citron/vinaigre + origan) assaisonne ta salade sans additif ni ballonnement."
+      },
+      {
+        "id": "shaker",
+        "num": "2",
+        "title": "Shaker · Smoothie fruits rouges & cacahuète",
+        "sub": "579 kcal · onctueux, frais et ultra digeste",
+        "gear": "Blender",
+        "mode": "Mixage rapide",
+        "time": "1 min",
+        "ingredients": [
+          "30 g whey isolate + 5 g créatine",
+          "120 g banane bien mûre (1 moyenne)",
+          "100 g fruits rouges surgelés",
+          "20 g beurre de cacahuète 100 % (sans sucre)",
+          "300–350 ml eau fraîche (pas glacée) + 1 pincée de cannelle",
+          "À côté : 30 g noix de Grenoble"
+        ],
+        "steps": [
+          "Verse 300–350 ml d’eau fraîche (non glacée) dans le blender, puis ajoute 30 g de whey isolate, 5 g de créatine, la banane bien mûre en morceaux, les 100 g de fruits rouges surgelés, les 20 g de beurre de cacahuète 100 % et 1 pincée de cannelle.",
+          "Mixe 25–30 sec seulement (éviter de trop fouetter limite l’air incorporé) puis laisse reposer 1 min.",
+          "Bois doucement sur 5–10 min en croquant les 30 g de noix de Grenoble à côté."
+        ],
+        "tip": "Une banane bien mûre, un peu de cannelle et 1 min de repos après mixage (pour faire tomber la mousse d’air) rendent le smoothie léger et zéro ballonnement."
+      },
+      {
+        "id": "soir",
+        "num": "3",
+        "title": "Soir · Poulet, patate douce fondante & 3 œufs mollets",
+        "sub": "Patate douce vapeur-rôtie + œufs mollets digestes",
+        "gear": "Ninja Speedi + Casserole",
+        "mode": "Steam Air Fry 195 °C · Casserole 6 min",
+        "time": "15–18 min",
+        "ingredients": [
+          "150 g filets de poulet",
+          "150 g patate douce épluchée en cubes",
+          "100 g légumes doux / salade",
+          "170 g œufs entiers (3 œufs L)",
+          "20 g huile d’olive (5–10 g cuisson + 10–15 g en vinaigrette méditerranéenne)",
+          "20 g ketchup sans sucres ajoutés",
+          "Vinaigrette méditerranéenne : reste d’huile d’olive crue, jus d’½ citron (ou vinaigre de cidre/balsamique), origan/thym ou cumin doux, sel, poivre",
+          "Épices cuisson : paprika fumé, herbes de Provence, curcuma, 1 pincée de cumin doux, sel, poivre"
+        ],
+        "steps": [
+          "Épluche et coupe les 150 g de patate douce en petits cubes (1,5 cm) : sans peau et bien cuite, elle se digère beaucoup mieux le soir.",
+          "Enrobe la patate douce, les 100 g de légumes doux et les 150 g de poulet avec 5–10 g d’huile d’olive, paprika fumé, herbes de Provence, curcuma, 1 pincée de cumin doux (anti-ballonnement), sel et poivre.",
+          "Au Ninja Speedi : verse 150 ml d’eau au fond de la cuve, pose la grille en position basse et répartis tout dessus. Curseur sur RAPID COOKER → mode STEAM AIR FRY → 195 °C · 15 min (secoue à mi-cuisson).",
+          "En parallèle à la casserole : plonge les 3 œufs dans l’eau bouillante 6 min pour des œufs mollets (blanc cuit, jaune coulant ultra digeste) ou 9 min pour des œufs durs, puis passe-les 30 sec sous l’eau froide.",
+          "Sers bien chaud avec ta vinaigrette méditerranéenne (10–15 g d’huile d’olive crue + citron/vinaigre + herbes) sur la salade/les légumes et 20 g de ketchup sans sucres ajoutés."
+        ],
+        "tip": "Le combo vapeur + air fry cuit la patate douce à cœur sans la frire, et le cumin doux + œufs mollets (6 min) + vinaigrette méditerranéenne gardent le dîner léger avant de dormir."
+      }
+    ]
+  }
+}
