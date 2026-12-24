@@ -1,0 +1,225 @@
+{
+  "description": "Liste de courses calculée depuis les quantités d'aliments par jour (4, 6, 8 ou 10 jours) — compléments hors calcul avec moment de prise.",
+  "shopRules": {
+    "eggWeightG": 56.7,
+    "eggBoxSize": 12,
+    "oilDensity": 0.916,
+    "meats": [
+      {
+        "id": "chicken",
+        "label": "Filets de poulet surgelés",
+        "packSize": 1000,
+        "one": "sachet 1 kg",
+        "many": "sachets 1 kg"
+      },
+      {
+        "id": "turkey",
+        "label": "Escalopes de dinde",
+        "mult": 1
+      },
+      {
+        "id": "cod",
+        "label": "Cabillaud",
+        "mult": 1
+      },
+      {
+        "id": "beef5",
+        "label": "Bœuf haché 5 %",
+        "mult": 1
+      }
+    ],
+    "fresh": [
+      {
+        "id": "veggies",
+        "label": "Poivrons (frais ou surgelés)",
+        "mult": 1
+      },
+      {
+        "id": "salade",
+        "label": "Salade verte (roquette, jeunes pousses ou laitue)",
+        "fixed": true,
+        "need": "Salade fraîche du soir avec les poivrons (vinaigrette ou sauce yaourt)",
+        "buy": "1–2 sachets / têtes"
+      },
+      {
+        "id": "sweet_potato",
+        "label": "Patate douce",
+        "mult": 1
+      },
+      {
+        "id": "banana",
+        "label": "Bananes",
+        "mult": 1.45
+      },
+      {
+        "id": "berries",
+        "label": "Fruits rouges surgelés",
+        "packSize": 500,
+        "one": "sachet 500 g",
+        "many": "sachets 500 g"
+      },
+      {
+        "id": "kiwi",
+        "label": "Kiwis verts",
+        "unitWeightG": 75,
+        "unitOne": "kiwi",
+        "unitMany": "kiwis"
+      },
+      {
+        "id": "citrons",
+        "label": "Citrons frais",
+        "fixed": true,
+        "need": "Vinaigrette méditerranéenne, sauce yaourt (salade) & poulet midi",
+        "buy": "4–5 citrons"
+      },
+      {
+        "id": "yaourt_nature",
+        "label": "Yaourt nature (ou fromage blanc)",
+        "fixed": true,
+        "need": "Sauce au yaourt citronnée et herbes (salade aux poivrons, poulet)",
+        "buy": "1 pack / 1 pot"
+      }
+    ],
+    "epicerie": [
+      {
+        "id": "pasta",
+        "label": "Pâtes Barilla Protein+ (Fusilli)",
+        "packSize": 400,
+        "one": "boîte 400 g",
+        "many": "boîtes 400 g",
+        "optional": true
+      },
+      {
+        "id": "tomato_sauce",
+        "label": "Sauce tomate nature (coulis / pulpe sans sucre)",
+        "fixed": true,
+        "need": "Sauce tomate aux herbes (pâtes & poulet)",
+        "buy": "1–2 bocaux / briques"
+      },
+      {
+        "id": "olive_oil",
+        "label": "Huile d'olive",
+        "type": "oil"
+      },
+      {
+        "id": "walnuts",
+        "label": "Noix de Grenoble",
+        "packSize": 150,
+        "one": "sachet 150 g",
+        "many": "sachets 150 g",
+        "optional": true
+      }
+    ],
+    "assaisonnements": [
+      {
+        "id": "vinaigre",
+        "label": "Vinaigre de cidre ou balsamique (sans sucre)",
+        "need": "Vinaigrette méditerranéenne (alternative citron)",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "curcuma",
+        "label": "Curcuma moulu",
+        "need": "Poulet & patate douce (anti-ballonnement)",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "gingembre",
+        "label": "Gingembre moulu",
+        "need": "Poulet midi (anti-ballonnement)",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "cumin",
+        "label": "Cumin doux",
+        "need": "Patate douce & poulet soir (anti-ballonnement)",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "herbes",
+        "label": "Thym & origan",
+        "need": "Digestifs · vinaigrette, sauce tomate, poulet & salade",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "cannelle",
+        "label": "Cannelle moulue",
+        "need": "Shaker (digestion & goût)",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "sel_poivre",
+        "label": "Sel & poivre noir",
+        "need": "Assaisonnement quotidien",
+        "buy": "Vérifier stock"
+      }
+    ],
+    "complementsHydration": "2 à 2,5 L d’eau répartis sur la journée (indispensable avec créatine et psyllium).",
+    "complements": [
+      {
+        "id": "psyllium",
+        "label": "Psyllium blond (enveloppe / tégument)",
+        "slot": "Matin",
+        "when": "Matin · à ≥ 2 h de tout autre complément",
+        "need": "Dans 250 ml d’eau (bu aussitôt) + 2ᵉ verre d’eau · selon étiquette",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "omega3",
+        "label": "Oméga-3 (Nutri&Co)",
+        "slot": "Midi",
+        "when": "Midi · pendant le repas",
+        "need": "Avec les lipides du repas pour optimiser l’absorption",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "vitd3",
+        "label": "Vitamine D3",
+        "slot": "Midi",
+        "when": "Midi · pendant le repas",
+        "need": "Liposoluble · avec le repas du midi (et les Oméga-3)",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "whey",
+        "label": "Whey isolate (Nutri&Co)",
+        "slot": "Shaker",
+        "when": "Après séance (Jour ON) ou collation 16–17 h (Jour OFF)",
+        "need": "Dans le shaker · hors calcul courses",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "creatine",
+        "label": "Créatine monohydrate (Nutri&Co)",
+        "slot": "Shaker",
+        "when": "Tous les jours (ON & OFF) · shaker ou avec un repas",
+        "need": "Prise quotidienne régulière · bien s’hydrater · hors calcul courses",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "zinc",
+        "label": "Zinc (1 gélule)",
+        "slot": "Shaker",
+        "when": "Après-midi / shaker (avec une prise alimentaire)",
+        "need": "Espacé ≥ 2 h du café/thé et séparé du magnésium du soir",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "collagen",
+        "label": "Collagène (optionnel)",
+        "slot": "Shaker",
+        "when": "Dans le shaker (ou 30–60 min avant séance)",
+        "need": "Optionnel · hors calcul courses",
+        "buy": "Vérifier stock"
+      },
+      {
+        "id": "magnesium",
+        "label": "Magnésium bisglycinate (Nutri&Co)",
+        "slot": "Soir",
+        "when": "Soir · au dîner ou 30–60 min avant le coucher",
+        "need": "Détente & sommeil · espacé du zinc",
+        "buy": "Vérifier stock"
+      }
+    ]
+  }
+}

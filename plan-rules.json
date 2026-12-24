@@ -1,0 +1,119 @@
+{
+  "kcalMin": 2000,
+  "kcalMax": 4500,
+  "defaultKcal": 2100,
+  "sauceReserveKcal": 100,
+  "profile": {
+    "birthDate": "1994-06-09",
+    "age": 32,
+    "heightCm": 182,
+    "sex": "male",
+    "currentWeightKg": 99,
+    "targetWeightKg": 82,
+    "activityFactor": 1.38,
+    "activityOfficeFactor": 1.25,
+    "carbCyclingDeltaKcal": 150,
+    "kcalFloor": 2000,
+    "gymRoundTripMin": 40,
+    "proteinMaxG": 160,
+    "fatFixedG": 95,
+    "fatOnPerKg": 1.0,
+    "fatOffPerKg": 1.2,
+    "weeklyLossPct": 0.008,
+    "weeklyLossMinKg": 0.5,
+    "weeklyLossMaxKg": 0.8
+  },
+  "fiber": {
+    "per1000Kcal": 14,
+    "minG": 20,
+    "maxG": 45,
+    "boostVeggiesG": 150
+  },
+  "foodCaps": {
+    "pasta": 90,
+    "sweet_potato": 150,
+    "raisins": 0,
+    "banana": 240,
+    "honey": 0,
+    "oats": 0,
+    "peanut_butter": 0,
+    "olive_oil": 60,
+    "avocado": 0,
+    "walnuts": 85,
+    "dark_choc": 0
+  },
+  "cutFoodCaps": {
+    "maxKcal": 2100,
+    "peanut_butter": 0,
+    "walnuts": 30,
+    "olive_oil": 40
+  },
+  "mealBases": {
+    "eggs": 170,
+    "veggiesMidi": 0,
+    "veggiesSoir": 150,
+    "tomatoSauceMidi": 0,
+    "mustardMidi": 0,
+    "ketchupMidi": 0,
+    "mustardSoir": 0,
+    "ketchupSoir": 0,
+    "whey": 30,
+    "creatine": 5,
+    "berries": 100,
+    "kiwiSoir": 150,
+    "peanutButter": 0,
+    "dark_choc": 0,
+    "walnutsOn": 10,
+    "walnutsOff": 10,
+    "avocadoOn": 0,
+    "avocadoOff": 0,
+    "oilMinG": 10
+  },
+  "cardioTargets": { "on": 40, "off": 0 },
+  "cardioOnDemand": {
+    "title": "Tapis incliné 30 min",
+    "minutes": 30,
+    "tag": "Sur feu vert coach",
+    "excludeSessions": ["LEGS"],
+    "detail": "Pente 8–12 % · 4,5–5,5 km/h · Zone 2 (~260–300 kcal, sans se tenir aux poignées) · fin de Push ou Pull, jamais sur Legs"
+  },
+  "cardioProtocol": {
+    "onHint": "Marche aller-retour salle · 20 + 20 min",
+    "offHint": "Repos complet · 0 min prévue",
+    "offCustomHint": "Tapis incliné · Zone 2",
+    "legsNote": "Déconseillé sur séance Legs · privilégie fin de Push ou Pull",
+    "trigger": "Déclencheur coach : si ta moyenne hebdo baisse de < 0,3 kg/sem pendant 2 semaines d’affilée (tour de taille stable, sommeil ≥ 7 h) → on garde 2 100 kcal et on active le palier suivant.",
+    "tiers": [
+      {
+        "level": "Palier 0",
+        "badge": "0 tapis / cycle",
+        "shortTag": "Sur feu vert coach",
+        "active": true,
+        "title": "40 min ON · 0 min OFF · 0 tapis incliné",
+        "detail": "20 min aller + 20 min retour salle (~120 min / cycle de 6 j · ~140 min / sem). Jours OFF 100 % repos + posture."
+      },
+      {
+        "level": "Palier 1",
+        "badge": "1× / cycle",
+        "shortTag": "Palier 1 · 1× / cycle",
+        "active": false,
+        "title": "+1 séance tapis incliné 30 min / cycle",
+        "detail": "En fin de Push ou Pull (tu es déjà à la salle, zéro trajet en plus). Pente 8–12 % · 4,5–5,5 km/h · Zone 2."
+      },
+      {
+        "level": "Palier 2",
+        "badge": "2× / cycle",
+        "shortTag": "Palier 2 · 2× / cycle",
+        "active": false,
+        "title": "2 séances tapis incliné 30 min / cycle",
+        "detail": "Fin de Push + fin de Pull (jamais sur Legs, toujours 0 min en jour OFF). Plafond avant pause Maintien."
+      }
+    ]
+  },
+  "proteinSwaps": [
+    ["chicken", "Poulet"],
+    ["turkey", "Dinde"],
+    ["cod", "Cabillaud"],
+    ["beef5", "Bœuf 5 %"]
+  ]
+}
