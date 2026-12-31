@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Mon Plan Santé — Split d'entraînement, courses par jour, recettes, compléments et cardio.">
+  <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Plan Santé">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=44">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=44">
+  <title>Mon Plan Santé</title>
+  <script>try{var t=localStorage.getItem('mon-plan-sante-apparence');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app" id="app" data-day="on">
+  <!-- EN-TÊTE iOS UNIQUE (avec Pilule Cycle interactive) -->
+  <header class="top" id="topHeader">
+    <div class="wrap top-bar">
+      <div class="top-title">
+        <div class="top-sub" id="date">Aujourd’hui</div>
+        <h1 id="screenTitle">Split</h1>
+      </div>
+      <button type="button" class="cycle-pill-btn" id="cyclePillBtn" aria-expanded="false" aria-controls="cycleSheet" hidden>
+        <span class="day-dot" aria-hidden="true"></span>
+        <span id="cyclePillText">Cycle</span>
+        <svg class="ic" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- Ruban discret d'aperçu d'un autre jour -->
+    <div class="peek-banner" id="peekBanner" hidden>
+      <span id="peekText">Aperçu d’un autre jour</span>
+      <button type="button" class="link-btn" id="backBtn">Aujourd’hui</button>
+    </div>
+
+    <!-- Sous-navigation contextuelle (Split / Courses) -->
+    <div id="subNavWrap" hidden>
+      <div class="seg" id="subNavBar" role="group" aria-label="Sous-section"></div>
+    </div>
+
+    <!-- ==================================================================
+         ONGLET 1 : SPLIT (Active Workout Focus + Routine OFF)
+         ================================================================== -->
+    <section class="view" id="view-seance" aria-label="Split d'entraînement">
+      <!-- Onboarding choix jour si cycle non défini -->
+      <section class="card onboarding-card" id="cycleOnboarding" hidden>
+        <h2>Quel jour du cycle es-tu ?</h2>
+        <p class="section-sub">Choisis ton point de départ pour synchroniser tes séances ON et OFF.</p>
+        <div class="cycle-grid" id="onboardingStrip" role="group" aria-label="Choisir le jour de départ"></div>
+      </section>
+
+      <!-- Jour ON : Séance -->
+      <div class="view" id="sessionBox">
+        <section class="hero-card" aria-label="Avancement de la séance">
+          <div class="sess-top">
+            <div class="sess-info">
+              <div class="sess-eyebrow">
+                <span class="day-badge" id="sessDayBadge">Jour ON</span>
+                <span class="tag-warn" id="deloadTag" hidden>Deload</span>
+              </div>
+              <h2 class="sess-title" id="sessTitle"></h2>
+              <div class="sess-count" id="setCount">—</div>
+              <span class="section-sub" id="sessSub"></span>
+            </div>
+            <div class="ring-wrap" aria-hidden="true">
+              <svg viewBox="0 0 74 74">
+                <circle class="ring-bg" cx="37" cy="37" r="29"/>
+                <circle class="ring-fg" id="sessRing" cx="37" cy="37" r="29"/>
+              </svg>
+              <span class="ring-pct" id="sessPct">0%</span>
+            </div>
+          </div>
+          <div class="sess-pills" id="sessPills"></div>
+        </section>
+
+        <p class="sec-label">Exercices</p>
+        <div class="view" id="exList"></div>
+        <div class="view" id="seanceCardioBox"></div>
+      </div>
+
+      <!-- Jour OFF : Récupération active -->
+      <div class="view" id="recoveryBox" hidden>
+        <section class="hero-card" aria-label="Récupération active">
+          <div class="rec-top">
+            <div>
+              <span class="day-badge">Jour OFF</span>
+              <h2 class="sess-title">Routine Posture</h2>
+              <p class="section-sub" id="recSub"></p>
+            </div>
+            <span class="status-pill" id="recCount">—</span>
+          </div>
+          <div class="track"><span id="recBar"></span></div>
+          <div class="rec-foot" id="recFoot" hidden></div>
+        </section>
+        <div class="card grouped-card" id="recList"></div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         ONGLET 1 : COURSES (Liste à cocher)
+         ================================================================== -->
+    <section class="view" id="view-courses" aria-label="Courses" hidden>
+      <section class="card cart-hero">
+        <div class="seg four" role="group" aria-label="Durée des courses">
+          <button type="button" data-shop="4" aria-pressed="false">4j</button>
+          <button type="button" data-shop="6" aria-pressed="false">6j</button>
+          <button type="button" data-shop="8" aria-pressed="true">8j</button>
+          <button type="button" data-shop="10" aria-pressed="false">10j</button>
+        </div>
+        <div class="cart-top">
+          <span id="cartBasis">Dans le panier</span>
+          <strong id="cartCount">—</strong>
+        </div>
+        <div class="track"><span id="cartBar"></span></div>
+        <div class="cart-actions">
+          <button type="button" class="mini-pill-btn" id="toggleHideCartBtn" aria-pressed="false">Masquer cochés</button>
+          <button type="button" class="link-btn" id="resetCart" hidden>Tout décocher</button>
+        </div>
+      </section>
+
+      <div class="view" id="groups"></div>
+    </section>
+
+    <!-- ==================================================================
+         SOUS-ONGLET COURSES : PAR JOUR
+         ================================================================== -->
+    <section class="view" id="view-quotidien" aria-label="Aliments par jour" hidden>
+      <section class="card panel">
+        <div class="seg four" role="group" aria-label="Horizon d'estimation">
+          <button type="button" data-shop="4" aria-pressed="false">4j</button>
+          <button type="button" data-shop="6" aria-pressed="false">6j</button>
+          <button type="button" data-shop="8" aria-pressed="true">8j</button>
+          <button type="button" data-shop="10" aria-pressed="false">10j</button>
+        </div>
+        <div class="panel-head-row">
+          <div>
+            <h2>Quantités par jour</h2>
+            <p class="section-sub" id="dailyBasisSub">Compléments hors calcul</p>
+          </div>
+          <button type="button" class="link-btn" id="resetDailyBtn" hidden>Par défaut</button>
+        </div>
+      </section>
+
+      <div class="view" id="dailyFoodsList"></div>
+      <div class="view" id="complementsTimingBox"></div>
+    </section>
+
+    <!-- ==================================================================
+         SOUS-ONGLET COURSES : RECETTES (Cartes → Sheet Recette)
+         ================================================================== -->
+    <section class="view" id="view-recettes" aria-label="Recettes" hidden>
+      <div class="view" id="recipesList"></div>
+    </section>
+
+    <!-- ==================================================================
+         ONGLET 4 : RÉGLAGES (iOS Grouped List native)
+         ================================================================== -->
+    <section class="view" id="view-kcal" aria-label="Réglages" hidden>
+      <p class="sec-label">Apparence</p>
+      <div class="card grouped-card">
+        <button type="button" class="settings-row" id="openThemeSheetBtn" aria-expanded="false" aria-controls="appMenu">
+          <span class="settings-ic">
+            <svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </span>
+          <span class="settings-txt">
+            <strong>Thème d’affichage</strong>
+            <small id="currentThemeLabel">Automatique (système)</small>
+          </span>
+          <svg class="ic chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+
+      <p class="sec-label">Copier mon plan</p>
+      <div class="card grouped-card">
+        <button type="button" class="settings-row" id="copyCoursesBtn">
+          <span class="settings-ic">
+            <svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          </span>
+          <span class="settings-txt">
+            <strong>Copier les courses</strong>
+            <small id="copyCoursesSub">Aliments par jour, liste &amp; compléments</small>
+          </span>
+          <svg class="ic chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+        <button type="button" class="settings-row" id="copySplitBtn">
+          <span class="settings-ic">
+            <svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7v10M3 9.5v5M18 7v10M21 9.5v5M6 12h12"/></svg>
+          </span>
+          <span class="settings-txt">
+            <strong>Copier le split</strong>
+            <small id="copySplitSub">Séances, charges &amp; récup</small>
+          </span>
+          <svg class="ic chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+
+      <p class="sec-label">Sauvegarde</p>
+      <div class="card grouped-card">
+        <button type="button" class="settings-row" data-export-json="1">
+          <span class="settings-ic">
+            <svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 19h14"/></svg>
+          </span>
+          <span class="settings-txt">
+            <strong>Exporter JSON</strong>
+            <small>Télécharger mes données</small>
+          </span>
+          <svg class="ic chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+        <button type="button" class="settings-row" data-import-json="1">
+          <span class="settings-ic">
+            <svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3"/><path d="M7 8l5-5 5 5"/><path d="M5 19h14"/></svg>
+          </span>
+          <span class="settings-txt">
+            <strong>Importer JSON</strong>
+            <small>Charger une sauvegarde</small>
+          </span>
+          <svg class="ic chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SOUS-ONGLET SPLIT : MES CHARGES
+         ================================================================== -->
+    <section class="view" id="view-charges" aria-label="Mes charges" hidden>
+      <div class="section-head">
+        <div>
+          <h2 id="loadsSummaryTitle">Mes charges</h2>
+          <p class="section-sub">Dernières charges et progression</p>
+        </div>
+      </div>
+      <div class="view" id="loadsSummary"></div>
+    </section>
+
+    <!-- ==================================================================
+         ONGLET 3 : CARDIO
+         ================================================================== -->
+    <section class="view" id="view-cardio" aria-label="Cardio" hidden>
+      <div class="view" id="cardioCard"></div>
+      <div class="view" id="cardioBonusBox"></div>
+      <div class="view" id="cardioPlanBox"></div>
+
+      <details class="card cardio-details">
+        <summary class="cardio-details-sum">
+          <span>Réglages · Cibles ON / OFF</span>
+          <svg class="ic chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+        </summary>
+        <div class="cardio-details-body">
+          <div class="panel-head-row">
+            <div>
+              <h2>Cardio ON / OFF</h2>
+              <p class="section-sub">Durée cible selon le type de jour</p>
+            </div>
+            <button type="button" class="link-btn" id="resetCardioBtn" hidden>Par défaut</button>
+          </div>
+          <div class="targets-two-col">
+            <div class="target-ctrl">
+              <span class="target-ctrl-lab"><i class="dot-on"></i>Jour ON</span>
+              <div class="stepper">
+                <button type="button" class="step-btn" data-scstep="on|-5" aria-label="Moins 5 min">−</button>
+                <span class="qty-wrap"><input type="number" id="myOnCardio" min="0" max="180" step="5" inputmode="numeric"><i>min</i></span>
+                <button type="button" class="step-btn" data-scstep="on|5" aria-label="Plus 5 min">+</button>
+              </div>
+            </div>
+            <div class="target-ctrl">
+              <span class="target-ctrl-lab"><i class="dot-off"></i>Jour OFF</span>
+              <div class="stepper">
+                <button type="button" class="step-btn" data-scstep="off|-5" aria-label="Moins 5 min">−</button>
+                <span class="qty-wrap"><input type="number" id="myOffCardio" min="0" max="180" step="5" inputmode="numeric"><i>min</i></span>
+                <button type="button" class="step-btn" data-scstep="off|5" aria-label="Plus 5 min">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <input type="file" id="imp" accept=".json,application/json" hidden>
+
+  <!-- MINUTEUR DE REPOS FLOTTANT (DYNAMIC ISLAND) -->
+  <div class="rest-island" id="restIsland" role="timer" aria-live="polite" hidden>
+    <div class="rest-left">
+      <svg class="rest-ring" viewBox="0 0 36 36" aria-hidden="true">
+        <circle class="rest-ring-bg" cx="18" cy="18" r="14"/>
+        <circle class="rest-ring-fg" id="restRingFg" cx="18" cy="18" r="14"/>
+      </svg>
+      <div class="rest-txt">
+        <strong id="restTimerVal">0:00</strong>
+        <small id="restTimerLabel">Repos</small>
+      </div>
+    </div>
+    <div class="rest-acts">
+      <button type="button" class="rest-btn" data-tadj="-15">−15s</button>
+      <button type="button" class="rest-btn" data-tadj="15">+15s</button>
+      <button type="button" class="rest-close" id="restCloseBtn" aria-label="Fermer le minuteur">
+        <svg class="ic" width="14" height="14" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- DOCK FLOTTANT LIQUID GLASS (4 ONGLETS) -->
+  <div class="dock-wrap">
+    <nav class="tabs" aria-label="Navigation principale">
+      <button type="button" class="tab" data-tab="seance" aria-current="page">
+        <svg class="ic" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7v10M3 9.5v5M18 7v10M21 9.5v5M6 12h12"/></svg>
+        <span>Split</span>
+      </button>
+      <button type="button" class="tab" data-tab="courses">
+        <svg class="ic" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4.5h2.4l2.1 10.5h10.5l2.2-7H7"/><circle cx="9.5" cy="19.2" r="1.3"/><circle cx="17.5" cy="19.2" r="1.3"/></svg>
+        <span>Courses</span>
+      </button>
+      <button type="button" class="tab" data-tab="cardio">
+        <svg class="ic" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></svg>
+        <span>Cardio</span>
+      </button>
+      <button type="button" class="tab" data-tab="kcal">
+        <svg class="ic" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v2.3M12 18.7V21M3 12h2.3M18.7 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M5.6 18.4l1.6-1.6M16.8 7.2l1.6-1.6"/></svg>
+        <span>Réglages</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- BOTTOM SHEET : APPARENCE (#appMenu) -->
+  <div class="sheet-wrap" id="appMenu" role="dialog" aria-modal="true" aria-labelledby="appMenuTitle" hidden>
+    <button type="button" class="sheet-scrim" id="appMenuScrim" aria-label="Fermer"></button>
+    <nav class="sheet-box" aria-label="Apparence">
+      <div class="sheet-grabber" aria-hidden="true"></div>
+      <div class="sheet-head">
+        <h2 id="appMenuTitle">Apparence</h2>
+        <button type="button" class="sheet-close" id="appMenuCloseBtn" aria-label="Fermer">
+          <svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="sheet-body">
+        <div class="seg three" role="group" aria-label="Thème de l’application">
+          <button type="button" data-look="auto" aria-pressed="true">Auto</button>
+          <button type="button" data-look="light" aria-pressed="false">Clair</button>
+          <button type="button" data-look="dark" aria-pressed="false">Sombre</button>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- BOTTOM SHEET : MON CYCLE -->
+  <div class="sheet-wrap" id="cycleSheet" role="dialog" aria-modal="true" aria-labelledby="cycleSheetTitle" hidden>
+    <button type="button" class="sheet-scrim" id="cycleScrim" aria-label="Fermer"></button>
+    <div class="sheet-box">
+      <div class="sheet-grabber" aria-hidden="true"></div>
+      <div class="sheet-head">
+        <div>
+          <h2 id="cycleSheetTitle">Mon cycle</h2>
+          <p class="section-sub" id="cycleSheetSub"></p>
+        </div>
+        <button type="button" class="sheet-close" id="cycleCloseBtn" aria-label="Fermer">
+          <svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="sheet-body">
+        <div class="cycle-grid" id="strip" role="group" aria-label="Jours du cycle"></div>
+        <div class="sheet-actions-row" id="todayActs">
+          <button type="button" class="ghost-btn" id="shiftBtn">Décaler d’un jour</button>
+          <button type="button" class="ghost-btn" id="changeDayBtn">Changer le jour</button>
+        </div>
+        <div class="grouped-card">
+          <button type="button" class="switch-row" id="cycleDeloadBtn" role="switch" aria-checked="false">
+            <span class="switch-txt">
+              <strong id="cycleDeloadTitle">Mode deload</strong>
+              <small id="cycleDeloadText"></small>
+            </span>
+            <span class="ios-switch" aria-hidden="true"><i></i></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTTOM SHEET : RECETTE -->
+  <div class="sheet-wrap" id="recipeSheet" role="dialog" aria-modal="true" aria-labelledby="recipeSheetTitle" hidden>
+    <button type="button" class="sheet-scrim" id="recipeScrim" aria-label="Fermer"></button>
+    <div class="sheet-box is-tall">
+      <div class="sheet-grabber" aria-hidden="true"></div>
+      <div class="sheet-head">
+        <div>
+          <h2 id="recipeSheetTitle">Recette</h2>
+          <p class="section-sub" id="recipeSheetSub"></p>
+        </div>
+        <button type="button" class="sheet-close" id="recipeCloseBtn" aria-label="Fermer">
+          <svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="sheet-body" id="recipeSheetBody"></div>
+    </div>
+  </div>
+
+  <!-- BOTTOM SHEET : CONFIRMATION iOS -->
+  <div class="sheet-wrap is-top" id="confirmSheet" role="dialog" aria-modal="true" aria-labelledby="confirmTitle" hidden>
+    <button type="button" class="sheet-scrim" id="confirmScrim" aria-label="Annuler"></button>
+    <div class="sheet-box">
+      <div class="sheet-grabber" aria-hidden="true"></div>
+      <div class="sheet-confirm-content">
+        <h2 id="confirmTitle"></h2>
+        <p id="confirmMsg"></p>
+      </div>
+      <div class="sheet-actions-stack">
+        <button type="button" class="btn" id="confirmOkBtn">Confirmer</button>
+        <button type="button" class="ghost-btn" id="confirmCancelBtn">Annuler</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="nutritionEngine.js"></script>
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    var hadSW = !!navigator.serviceWorker.controller, reloaded = false;
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      if (!hadSW || reloaded) return;
+      reloaded = true;
+      location.reload();
+    });
+    navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).then(function (reg) {
+      document.addEventListener('visibilitychange', function () {
+        if (document.visibilityState === 'visible') reg.update().catch(function () {});
+      });
+    }).catch(function () {});
+  });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,247 @@
+{
+  "description": "Les 3 prises de la journée (2 repas + 1 shaker : Midi, Shaker, Soir).",
+  "mealMeta": {
+    "midi": {
+      "num": "1",
+      "name": "Midi",
+      "sub": "Repas 1 · 12 h 30 – 13 h 30",
+      "supps": "Oméga-3 (Nutri&Co) · Vitamine D3",
+      "suppNote": "Avec le repas du midi (les lipides boostent l’absorption)",
+      "ensureFoods": [
+        "olive_oil"
+      ]
+    },
+    "collation": {
+      "num": "2",
+      "nameOn": "Shaker post-séance",
+      "nameOff": "Collation shaker",
+      "subOn": "Après séance · 16 h – 18 h",
+      "subOff": "Après-midi · 16 h – 17 h",
+      "supps": "Zinc (1 gélule) · Collagène (optionnel)",
+      "suppNote": "Autour de l’entraînement / shaker · Zinc espacé du café/thé · Créatine tous les jours",
+      "ensureFoods": [
+        "berries",
+        "banana",
+        "walnuts"
+      ]
+    },
+    "soir": {
+      "num": "3",
+      "name": "Soir",
+      "sub": "Dîner · 20 h – 21 h",
+      "supps": "Magnésium bisglycinate (Nutri&Co)",
+      "suppNote": "Au dîner ou 30–60 min avant de dormir · 2 kiwis en dessert",
+      "ensureFoods": [
+        "olive_oil",
+        "kiwi"
+      ]
+    }
+  },
+  "dailySchedule": {
+    "sectionLabel": "Timing de la journée",
+    "title": "Quand manger quoi",
+    "sub": "Horaires souples (± 1 h) · Jour ON & OFF",
+    "hydration": "2 à 2,5 L d’eau répartis sur la journée (indispensable avec créatine, kiwis et psyllium).",
+    "slots": [
+      {
+        "time": "7 h 30 – 9 h 30",
+        "label": "Matin",
+        "title": "Eau, café ou thé · Option psyllium",
+        "detail": "Grand verre d’eau au réveil. Pour viser ~30 g de fibres : psyllium blond (commence à 2–3 g/j puis 5–7 g selon l’étiquette) dans 250 ml d’eau bu aussitôt + 2ᵉ verre d’eau, à ≥ 2 h de tout complément.",
+        "tag": "≥ 2 h compléments"
+      },
+      {
+        "time": "12 h 30 – 13 h 30",
+        "label": "Midi",
+        "title": "Repas 1 · Poulet rôti & pâtes sauce tomate",
+        "detail": "150 g poulet · 90 g pâtes Barilla Protein+ crues · 20 g huile d’olive + sauce tomate nature aux herbes (~40 kcal dans la marge sauces). Prends Oméga-3 et Vitamine D3 pendant le repas (les lipides facilitent l’absorption). Bonus : 5–10 min de marche après.",
+        "tag": "Oméga-3 · Vit. D3"
+      },
+      {
+        "time": "16 h – 18 h",
+        "label": "Shaker",
+        "title": "Smoothie fruits rouges & noix",
+        "detail": "Jour ON : juste après la salle (ou 1 h 30–2 h avant si tu préfères). Jour OFF : collation vers 16–17 h contre le coup de faim. Créatine 5 g tous les jours + Zinc (espacé du café/thé) + Collagène optionnel.",
+        "tag": "Créatine · Zinc"
+      },
+      {
+        "time": "20 h – 21 h",
+        "label": "Soir",
+        "title": "Dîner · Poulet, patate douce, œufs, salade poivrons & 2 kiwis",
+        "detail": "150 g poulet · 3 œufs mollets · 150 g patate douce · salade verte + 150 g poivrons · 20 g huile d’olive (vinaigrette ou sauce yaourt dans la marge sauces) · 2 kiwis en dessert (2–3 h avant dodo). Magnésium bisglycinate au dîner ou avant de dormir.",
+        "tag": "Magnésium · 2 kiwis"
+      }
+    ]
+  },
+  "digestionGuide": {
+    "sectionLabel": "Digestion",
+    "title": "Préparation digeste",
+    "sub": "Cuisson douce, épices anti-ballonnement & repas légers",
+    "sections": [
+      {
+        "title": "Pâtes Barilla Protein+ & patate douce",
+        "badge": "Féculents",
+        "tips": [
+          "Pâtes Barilla Protein+ : cuis-les à la casserole dans un grand volume d’eau bouillante salée, 12 min juste al dente (ne pas surcuire les Protein+ à la protéine de pois).",
+          "Patate douce : épluche-la et cuis-la à la vapeur-rôtie (Steam Air Fry) jusqu’à ce qu’elle soit bien fondante.",
+          "Mange chaud ou bien réchauffé : les féculents froids forment de l’amidon résistant qui fait gonfler plus facilement."
+        ]
+      },
+      {
+        "title": "Assaisonnements & réflexes",
+        "badge": "Anti-ballonnement",
+        "tips": [
+          "Épices amies du ventre plat : curcuma, gingembre, cumin doux, paprika fumé, thym, origan, laurier, citron (évite ail et oignon en poudre si tu ballonne facilement).",
+          "Vinaigrette méditerranéenne (salade aux poivrons) : utilise la majorité de ton huile d’olive crue à froid + jus d’½ citron (ou 1 c. à soupe de vinaigre de cidre/balsamique) + origan/thym + sel et poivre (mélange d’abord sel + citron/vinaigre, puis fouette l’huile).",
+          "Sauce au yaourt citronnée et herbes (salade aux poivrons ou poulet) : mélange 1 yaourt nature (ou fromage blanc) avec 1 c. à café de moutarde, 1 c. à soupe de jus de citron, de la ciboulette, sel et poivre.",
+          "Sauce tomate nature aux herbes (pâtes & poulet) : fais chauffer 100 g de coulis ou pulpe de tomate nature (sans sucre ajouté) à feu doux avec origan/thym, sel, poivre et un filet de ton huile d’olive crue du repas (évite ail et oignon en poudre si tu ballonne facilement).",
+          "Mâche bien, évite les boissons glacées pendant le repas et marche 5–10 min après manger si possible."
+        ]
+      }
+    ]
+  },
+  "recipes": {
+    "introTitle": "Cuisine healthy & digeste",
+    "introSub": "Ninja Speedi, Casserole & Blender · 3 étapes faciles par repas",
+    "gear": [
+      "Ninja Speedi",
+      "Casserole",
+      "Blender"
+    ],
+    "items": [
+      {
+        "id": "midi",
+        "num": "1",
+        "title": "Midi · Poulet rôti & pâtes sauce tomate aux herbes",
+        "sub": "677 kcal (+ ~40 kcal sauce) · Casserole + Ninja Speedi · 15 min · 3 étapes",
+        "gear": "Casserole + Ninja Speedi",
+        "mode": "Casserole (al dente) + Air Fry 195 °C",
+        "time": "15 min",
+        "ingredients": [
+          "150 g filets de poulet",
+          "90 g pâtes Barilla Protein+ crues",
+          "100 g coulis ou pulpe de tomate nature sans sucre (recette 5, ~40 kcal dans la marge sauces)",
+          "20 g huile d’olive (5 g cuisson poulet + 15 g cru dans la sauce tomate / sur les pâtes)",
+          "Épices : origan, thym ou basilic, curcuma, gingembre, citron, sel, poivre"
+        ],
+        "steps": [
+          "Cuis les pâtes Barilla Protein+ (90 g) à la casserole dans un grand volume d’eau bouillante salée 12 min al dente, puis égoutte.",
+          "En parallèle au Ninja Speedi : enrobe le poulet (150 g) avec 5 g d’huile d’olive et les épices, puis cuis en Air Fry / Steam Air Fry à 195 °C pendant 12–14 min (+3 min si poulet surgelé, vérifie qu’il est cuit à cœur).",
+          "Réchauffe 3–5 min le coulis de tomate nature avec origan/thym (recette 5), ajoute hors du feu les 15 g d’huile d’olive crue, puis nappe les pâtes al dente et sers chaud avec le poulet rôti."
+        ],
+        "tip": "Un vrai plat italien simple et gourmand, sans mélange bizarre : pâtes al dente, sauce tomate nature aux herbes + huile d’olive crue et poulet juteux. Les ~100 kcal de marge sauces du plan couvrent ta sauce tomate du midi et ta sauce salade du soir."
+      },
+      {
+        "id": "shaker",
+        "num": "2",
+        "title": "Shaker · Smoothie fruits rouges & noix",
+        "sub": "459 kcal · 1 min au blender · 3 étapes",
+        "gear": "Blender",
+        "mode": "Mixage rapide",
+        "time": "1 min",
+        "ingredients": [
+          "30 g whey isolate + 5 g créatine",
+          "120 g banane bien mûre (1 moyenne)",
+          "100 g fruits rouges surgelés",
+          "300–350 ml eau fraîche (pas glacée) + cannelle",
+          "À côté : 30 g noix de Grenoble"
+        ],
+        "steps": [
+          "Mets dans le blender : 300–350 ml d’eau fraîche, whey (30 g), créatine (5 g), banane (120 g), fruits rouges (100 g) et 1 pincée de cannelle.",
+          "Mixe 25–30 sec max (moins d’air = moins de ballonnement), puis laisse poser 1 min.",
+          "Bois tranquillement en croquant les 30 g de noix de Grenoble à côté."
+        ],
+        "tip": "Une banane bien mûre, un peu de cannelle et 1 min de repos après mixage (pour faire tomber la mousse d’air) rendent le smoothie léger et zéro ballonnement."
+      },
+      {
+        "id": "soir",
+        "num": "3",
+        "title": "Soir · Poulet, patate douce, œufs, salade aux poivrons & 2 kiwis",
+        "sub": "857 kcal (+ salade/sauce) · Ninja Speedi + casserole · 15 min · 3 étapes",
+        "gear": "Ninja Speedi + Casserole",
+        "mode": "Steam Air Fry 195 °C · Casserole 6 min",
+        "time": "15 min",
+        "ingredients": [
+          "150 g filets de poulet",
+          "150 g patate douce épluchée en cubes",
+          "170 g œufs entiers (3 œufs L)",
+          "Salade verte (roquette, jeunes pousses ou laitue) + 150 g poivrons (crus croquants si frais, ou rôtis tièdes si surgelés)",
+          "20 g huile d’olive (5 g cuisson + 15 g vinaigrette méditerranéenne)",
+          "150 g kiwis verts (2 kiwis moyens)",
+          "Au choix sur la salade aux poivrons : vinaigrette méditerranéenne (recette 6) ou sauce au yaourt citronnée et herbes (recette 4)",
+          "Épices : curcuma, cumin doux, thym/origan, sel, poivre"
+        ],
+        "steps": [
+          "Au Ninja Speedi : coupe la patate douce (150 g) épluchée en cubes (1,5 cm) et mélange avec le poulet (150 g), 5 g d’huile d’olive et les épices (ajoute aussi les poivrons si surgelés pour les rôtir tièdes). Verse 150 ml d’eau au fond, grille basse, Steam Air Fry (curseur Rapid Cooker) · 195 °C · 15 min (secoue à mi-cuisson, vérifie que le poulet est cuit à cœur).",
+          "En même temps à la casserole : plonge les 3 œufs dans l’eau bouillante 6 min (mollets, plus digestes) ou 9 min (durs), puis passe-les 30 sec sous l’eau froide.",
+          "Assemble ta salade verte avec les 150 g de poivrons (crus en lanières ou rôtis tièdes), assaisonne avec les 15 g d’huile d’olive crue en vinaigrette méditerranéenne (recette 6) ou la sauce au yaourt citronnée (recette 4), puis termine avec les 2 kiwis."
+        ],
+        "tip": "Les poivrons sont uniquement dans la salade du soir (croquants crus ou rôtis tièdes sur de la roquette), avec patate douce fondante au cumin doux, œufs mollets (6 min) et 2 kiwis digestifs."
+      },
+      {
+        "id": "sauce_yaourt",
+        "num": "4",
+        "title": "Sauce · Yaourt citronnée et herbes",
+        "sub": "Parfaite pour la salade aux poivrons ou le poulet (~70 kcal)",
+        "gear": "Bol",
+        "mode": "Sans cuisson · À froid",
+        "time": "2 min",
+        "ingredients": [
+          "1 yaourt nature (ou fromage blanc)",
+          "1 c. à café de moutarde",
+          "1 c. à soupe de jus de citron",
+          "Ciboulette",
+          "Sel et poivre"
+        ],
+        "steps": [
+          "Dans un bol, mélange 1 yaourt nature (ou fromage blanc) avec 1 c. à café de moutarde et 1 c. à soupe de jus de citron jusqu’à obtenir une texture homogène.",
+          "Ajoute la ciboulette ciselée, sale et poivre à ton goût, puis mélange bien.",
+          "Sers bien frais dans ta salade aux poivrons ou avec le poulet / poisson."
+        ],
+        "tip": "Fraîche, légère (~70 kcal dans la marge sauces) et prête en 2 min : idéale pour ta salade verte aux poivrons en alternative ou en complément de la vinaigrette méditerranéenne."
+      },
+      {
+        "id": "sauce_tomate",
+        "num": "5",
+        "title": "Sauce · Tomate nature aux herbes",
+        "sub": "Parfaite avec les pâtes Barilla Protein+ et le poulet (~40 kcal)",
+        "gear": "Casserole",
+        "mode": "Feu doux · 5 min",
+        "time": "5 min",
+        "ingredients": [
+          "100 g coulis ou pulpe de tomate nature (sans sucre ajouté)",
+          "1 filet d’huile d’olive (prélevé sur ta portion du repas)",
+          "Origan, thym ou basilic",
+          "Sel et poivre"
+        ],
+        "steps": [
+          "Verse le coulis ou la pulpe de tomate nature dans une petite casserole à feu doux pendant 3 à 5 min.",
+          "Assaisonne avec origan/thym (ou basilic), sel et poivre (évite ail et oignon en poudre si tu ballonne facilement).",
+          "Hors du feu, ajoute un filet de ton huile d’olive crue du repas puis mélange directement avec les pâtes al dente et le poulet."
+        ],
+        "tip": "Choisis une sauce tomate 100 % tomates nature (sans sucre ni huile ajoutée, ~35–42 kcal pour 100 g, couverte par la marge sauces) : légère, digeste et délicieuse sur tes pâtes du midi."
+      },
+      {
+        "id": "sauce_vinaigrette",
+        "num": "6",
+        "title": "Sauce · Vinaigrette méditerranéenne",
+        "sub": "Parfaite pour la salade aux poivrons et la patate douce",
+        "gear": "Bol",
+        "mode": "Sans cuisson · À froid",
+        "time": "1 min",
+        "ingredients": [
+          "15 g huile d’olive extra vierge (prélevée sur ta portion du repas)",
+          "Jus d’½ citron frais (ou 1 c. à soupe de vinaigre de cidre / balsamique sans sucre)",
+          "Origan ou thym",
+          "Sel et poivre noir"
+        ],
+        "steps": [
+          "Dans un bol, dissous d’abord le sel et le poivre dans le jus de citron (ou le vinaigre).",
+          "Ajoute l’origan ou le thym, puis verse ton huile d’olive crue en fouettant rapidement pour émulsionner.",
+          "Arrose la salade aux poivrons juste avant de servir pour préserver les polyphénols de l’huile d’olive."
+        ],
+        "tip": "Utiliser ton huile d’olive crue à froid avec du citron ou du vinaigre de cidre aide la digestion, ralentit la glycémie et évite les sauces industrielles sucrées."
+      }
+    ]
+  }
+}
